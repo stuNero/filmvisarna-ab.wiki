@@ -1,4 +1,4 @@
 # Technical Debt
 
-### Seat Selection Page
+## Seat Selection Page
 - bla bla
