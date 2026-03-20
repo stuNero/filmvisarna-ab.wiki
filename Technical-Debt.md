@@ -13,5 +13,7 @@ The site utilizes tailwind, which unlike other existing libraries may necessitat
 
 The site as of end of development does not utilize ACL or any form of whitelisting/blacklisting, and would need refactoring of some data requests to be adapted for it.
 
+The project does not currently implement any form of GDPR adherence or removal of data.
+
 ## Seat Selection Page
 - GenerateBookingID has code not 100% understood and is loaned to some extent
