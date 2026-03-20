@@ -11,6 +11,8 @@ The site is designed to permit un-registered users complete bookings, according 
 
 The site utilizes tailwind, which unlike other existing libraries may necessitate somewhat longer iteration cycles, due to lack of pre-made components.
 
+
+## Implementation Limitations
 The site as of end of development does not utilize ACL or any form of whitelisting/blacklisting, and would need refactoring of some data requests to be adapted for it.
 
 The project does not currently implement any form of GDPR adherence or expiration of data.
