@@ -17,5 +17,5 @@ The site as of end of development does not utilize ACL or any form of whitelisti
 
 The project does not currently implement any form of GDPR adherence or expiration of data.
 
-## Seat Selection Page
+Seat Selection Page:
 - GenerateBookingID has code not 100% understood and is loaned to some extent
