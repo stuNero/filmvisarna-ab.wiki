@@ -11,5 +11,7 @@ The site is designed to permit un-registered users complete bookings, according 
 
 The site utilizes tailwind, which unlike other existing libraries may necessitate somewhat longer iteration cycles, due to lack of pre-made components.
 
+The site as of end of development does not utilize ACL or any form of whitelisting/blacklisting, and would need refactoring of some data requests to be adapted for it.
+
 ## Seat Selection Page
 - GenerateBookingID has code not 100% understood and is loaned to some extent
